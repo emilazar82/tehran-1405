@@ -1,0 +1,23 @@
+{
+ "name": "TEHRAN 1405",
+ "short_name": "TEHRAN 1405",
+ "description": "Open-World-Action aus der Vogelperspektive in einem stilisierten Teheran: Aufträge, Taxi-Schichten, Polizei.",
+ "lang": "de",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "background_color": "#0b1020",
+ "theme_color": "#0b1020",
+ "icons": [
+  {
+   "src": "symbol-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "symbol-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
